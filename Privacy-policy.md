@@ -102,10 +102,6 @@ You are advised to consult this Privacy Policy regularly for any changes, as con
 
 This privacy policy is effective as of **2024-12-15**
 
-以下は、「Your Consent」セクションに「エラー発生時のみ収集」を強調して、ユーザーが具体的にどのような同意をしているのかを明確化した修正版です。
-
----
-
 ## Your Consent
 
 By using the Application, you explicitly consent to the collection and processing of information as outlined in this Privacy Policy. Specifically:
