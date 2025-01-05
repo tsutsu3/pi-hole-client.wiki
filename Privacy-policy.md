@@ -1,6 +1,6 @@
 # Privacy Policy
 
-This privacy policy applies to the [Pi-hole Client](https://github.com/tsutsu3/pi-hole-client) app (hereby referred to as "Application") for mobile devices that was created by [tsutsu3](https://github.com/tsutsu3) as a Free service. This service is intended for use "AS IS".
+This privacy policy applies to the [Pi-hole client](https://github.com/tsutsu3/pi-hole-client) app (hereby referred to as "Application") for mobile devices that was created by [tsutsu3](https://github.com/tsutsu3) as a Free service. This service is intended for use "AS IS".
 
 ## Information Collection and Use
 
