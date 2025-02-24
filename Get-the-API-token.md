@@ -1,4 +1,4 @@
-# Getting the API token
+# Getting the API token (v5 only)
 This guide explains how to get the API token to authenticate the application with your Pi-hole server. 
 
 > [!NOTE]  
