@@ -12,7 +12,7 @@ This is an unofficial application. The Pi-hole team and the development of the P
 
 ## Guides
 - ### [Create a connection](wiki/Create-a-connection)
-- ### [Get the API token](wiki/Get-the-API-token)
+- ### [Get the API token (v5 only)](wiki/Get-the-API-token)
 
 ## Other
 * ### [Privacy policy](wiki/Privacy-policy)
