@@ -2,6 +2,13 @@
 
 On this page, there are explained all the instructions about how to create a connection to the server with different circunstances. These are the most common cases. There may be other configurations that aren't covered by this guide.
 
+## ⚙️ Common settings
+
+- **Version**: You can choose between `v5` and `v6 (default)`. The latest version is `v6`, while the previous generation is `v5`.
+- **Authentication**:
+   - **v5**: Requires a API **token** (See: [[Get the API token|Get-the-API-token]])
+   - **v6**: Requires a **password** to log in to the web UI.
+
 ## 1. Basic connection
 The simplest case. The Pi-hole server usually is installed on a Raspberry Pi and the web administration panel is on the default port (80).
 * **IP address or domain:** your Pi-hole server IP
@@ -49,3 +56,6 @@ You have your Pi-hole server behind a reverse proxy.
 * **HTTP/HTTPS:** HTTPS
 
 \* Example: https://<span>mydomain.com<b>/pihole</b>/admin/</span>index.php
+
+> [!CAUTION]
+> Currently, connections via a reverse proxy have not been tested, and their operation is not guaranteed.
