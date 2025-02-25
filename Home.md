@@ -1,8 +1,8 @@
-# `Pi-hole client` Wiki
-DroidHole is an application created with Flutter that allows you to manage your Pi-hole® server on an easy way.
+# Pi-hole client Wiki
+`Pi-hole client` is an application created with Flutter that allows you to manage your Pi-hole® server on an easy way.
 
 ## Requirements to use `Pi-hole client`
-There are the minimum required elements to use `Pi-hole Client` with your Pi-hole® server.
+There are the minimum required elements to use `Pi-hole client` with your Pi-hole® server.
 
 - **Pi-hole server:** version 5.12 or greater (including version 6.x)
 - **Web admin panel:** version 5.14.2 or greater (including version 6.x)
