@@ -5,6 +5,9 @@ This privacy policy applies to the [Pi-hole client](https://github.com/tsutsu3/p
 ## Information Collection and Use
 
 The Application collects information **only in the event of an error** to help developers identify and fix issues.
+
+By **default**, error logging is **disabled**, and users must manually enable it in the settings if they wish to participate.
+
 The collected information includes the following:
 
 ### Automatically Collected Information During Errors
@@ -58,6 +61,12 @@ This information is:
 
 The Service Provider ensures that no personal information, such as emails, usernames, or passwords, is included in the collected data.
 
+### Opt-Out of Error Logging
+
+By default, the Application **does not send any error logs.** Users must explicitly enable error reporting in the Application settings if they wish to contribute error logs.
+
+If error logging is enabled, users can disable it at any time in the settings menu. 
+
 ## Additional Notes
 
 This policy ensures that all collected data is anonymized and used solely for debugging purposes.
@@ -78,6 +87,8 @@ The Service Provider may disclose collected information in the following circums
 ## Opt-Out Rights
 
 You can stop all information collection by uninstalling the Application. Use the standard uninstall procedures available on your mobile device or app marketplace.
+
+Additionally, you may disable error logging in the Application settings if it has been enabled.
 
 ## Data Retention Policy
 
@@ -100,7 +111,7 @@ This Privacy Policy may be updated from time to time for any reason.
 The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy.
 You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of **2024-12-15**
+This privacy policy is effective as of **2025-02-25**
 
 ## Your Consent
 
