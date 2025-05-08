@@ -31,15 +31,24 @@ You have enabled HTTPS connections on your Pi-hole server config, but you access
 * **HTTP/HTTPS:** HTTPS
 
 > [!IMPORTANT]  
-> If you are using **Pi-hole v6** with a **self-signed SSL certificate**, 
-> the connection may fail due to certificate validation errors. 
-> To avoid SSL certificate issues, you **must** do the following **before** connecting:
+> If you are using **Pi-hole v6** with a **self-signed SSL certificate**, the connection may fail if self-signed certificates are not allowed.  
+> **To prevent SSL certificate validation errors**, please follow the steps below based on your app version:
+>
+> **App version >= v1.3.0**
+> 1. Go to: `Settings > Servers`
+> 2. Select an existing server or create a new one
+> 3. Check **Allow self-signed certificates** (`default: checked`)
+>
+> ![](https://github.com/user-attachments/assets/3d1a83ce-96a2-4866-8e28-2c66f08ee2f1)
 > 
+> **App version < v1.3.0**
 > 1. Go to: `Settings > Advanced settings > Don't check SSL certificate`
-> 2. Turn it `ON`
+> 2. Turn it `ON` (default: `ON`)
 > 3. Restart the application
 >
 > Once the app restarts, you can proceed with the connection.
+>
+> ![](https://github.com/user-attachments/assets/34f8ba4a-83d9-4afd-a04e-4418f1f623cc)
 
 ## 4. HTTPS connection with custom port (or exposed port) 🔒
 You have enabled HTTPS connections on your Pi-hole server config and you have an exposed port on your router to access it.
