@@ -30,7 +30,7 @@ Shifting the interval slightly **up or down** can help avoid this.
 * 4 seconds (4000 ms)
 * 6 seconds (6000 ms)
 
-> Since version 1.4.0, the app automatically adds a small buffer to avoid this
+> Since version 1.5.0, the app automatically adds a small buffer to avoid this
 > issue, but manual adjustment may still help in some cases.
 
 ### 🔧 Optional Tip
