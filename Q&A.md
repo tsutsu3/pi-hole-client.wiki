@@ -4,7 +4,7 @@
 
 |home|servers|settings|
 |---|---|---|
-|<img height="512" alt="Screenshot_1752314770" src="https://github.com/user-attachments/assets/aedc0ec6-b421-4bf0-9bf4-25d1c0e6fd5c" />|<img height="512" alt="Screenshot_1752314921" src="https://github.com/user-attachments/assets/f3d57369-2cd6-40ea-b500-c2e4e69eab28" />|<img  height="512" alt="Screenshot_1752314992" src="https://github.com/user-attachments/assets/ac0995bb-49d4-45fb-96dd-67ed9cafc210" />|
+|![](https://github.com/user-attachments/assets/aedc0ec6-b421-4bf0-9bf4-25d1c0e6fd5c)|![](https://github.com/user-attachments/assets/f3d57369-2cd6-40ea-b500-c2e4e69eab28)|![](https://github.com/user-attachments/assets/ac0995bb-49d4-45fb-96dd-67ed9cafc210)|
 
 ### 💡 Answer
 
