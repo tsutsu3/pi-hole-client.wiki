@@ -111,25 +111,7 @@ This Privacy Policy may be updated from time to time for any reason.
 The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy.
 You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of **2025-02-25**
-
-## Your Consent
-
-By using the Application, you explicitly consent to the collection and processing of information as outlined in this Privacy Policy. Specifically:
-
-1. **Error-Triggered Data Collection**
-   - You acknowledge and agree that the Application collects information **only in the event of an error**. This includes diagnostic information, such as IP address, which may be used to infer approximate geographical location (e.g., country and city), as detailed in the [Information Collection and Use](#information-collection-and-use) section.
-
-2. **Limited and Anonymized Data**
-   - You consent to the collection of anonymized and aggregated data, ensuring that no personal or sensitive information, such as emails, usernames, passwords, or precise location data, is ever collected.
-
-3. **Purpose-Driven Use**
-   - You agree that the collected information will be used solely to diagnose and fix issues in the Application, and will be deleted once it is no longer needed.
-
-4. **Third-Party Services**
-   - You understand that anonymized data may be shared with trusted third-party services, such as [Sentry](https://sentry.io/privacy/), to assist in error logging and analysis, as described in the "Third Party Access" section.
-
-If you do not agree to these terms, you may stop using the Application and uninstall it from your device.
+This privacy policy is effective as of **2025-10-15**
 
 ## Contact Us
 
