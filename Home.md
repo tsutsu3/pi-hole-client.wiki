@@ -1,19 +1,7 @@
-# Pi-hole client Wiki
-`Pi-hole client` is an application created with Flutter that allows you to manage your Pi-hole® server on an easy way.
+# Pi-hole Client Wiki
 
-## Requirements to use `Pi-hole client`
-There are the minimum required elements to use `Pi-hole client` with your Pi-hole® server.
+The Pi-hole Client documentation has moved from the GitHub Wiki to the new documentation site.
 
-- **Pi-hole server:** version 5.12 or greater (including version 6.x)
-- **Web admin panel:** version 5.14.2 or greater (including version 6.x)
+Please refer to the following page for the latest documentation:
 
-## Disclaimer
-This is an unofficial application. The Pi-hole team and the development of the Pi-hole software is not related in any way with this application.
-
-## Guides
-- ### [Create a connection](wiki/Create-a-connection)
-- ### [Get the API token (v5 only)](wiki/Get-the-API-token)
-- ### [Q&A](wiki/Q&A)
-
-## Other
-* ### [Privacy policy](wiki/Privacy-policy)
+[Pi-hole client Docs](https://tsutsu3.github.io/pi-hole-client/docs/intro/)
